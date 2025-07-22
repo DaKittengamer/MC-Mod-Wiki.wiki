@@ -1,6 +1,7 @@
-Last known mod version:
+Mod Author: milu012345
 
-Last known MC version supported:
+Versions:
+       MC 1.20.1
 
 Uploaded to:
 
